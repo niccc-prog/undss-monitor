@@ -1,5 +1,32 @@
 [
   {
+    "time": "2026-12-04T04:30:15.080287+00:00",
+    "kind": "spike",
+    "subject": "⚠️ UNDSS monitor: negative coverage spike (3 in 24h)",
+    "intro": "3 negative mentions in the last 24 hours — 6.0× the recent daily average of 0.0.",
+    "items": [
+      {
+        "title": "UN issues security advisory for staff amid fears of political violence in Bangladesh",
+        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNa2xlRG9PeU5xazFubjNtNjN1VlRFS3JSN2RpMENFYllJTEpyRXlJSlYwQlpNR1cwUjJlVDlMclBvZnJmVnBJSGJlUUpxTjYtdE53VGpqX19TUnV5WVJlMjA5eUJYRVFPWW1KZFQ1QzdvM05oQ2FVal9QNktKM0EzX2V6c3plTjdHNWdtRQ?oc=5",
+        "outlet": "The Financial Express",
+        "source": "Google News"
+      },
+      {
+        "title": "UN warns employees against travelling to Bangladesh on 11-19 December",
+        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNTkFBUGtPbGhtdGh3UENwdUxyVTdVelRVUVNxVThhVko2VHpZNndJU2Z4c0Z5bUlLX0xPOTNvMHRQak9VTEgtQVEzMjRMWUh6Umlia1hmaFNxWThJX21NRTA5aGY1QnBDQkY4YllMZlRQZTl2UE1LTkYwMjJTZ2FobnRSUnNyQUZQZTBFNTFwVTViWmFvMnZLRnBWNVNUcTNwakhsLTQ2dkg3ZEkydm04cDJuUQ?oc=5",
+        "outlet": "Daily Sun",
+        "source": "Google News"
+      },
+      {
+        "title": "UN discourages staff travel to Bangladesh from 11 to 19 December",
+        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxORDJwT0JrVDc5Xzl3NDd4WkJhanhXaWNMUEJQU0pvSkMzU2Foc2JHSFcxckZKemIwSnJWVzFWT1V1V0c1YzhybEVRTFNjUVpDQlRUUDdnRDdrSW5vUmo3UExRWmxNVEcyVnE5NS1PTERqVG4tbnlmVkFIVFhZSG5iWkZDUTE2eEpaYjFPaURsakRrUlN2aFBZaQ?oc=5",
+        "outlet": "Views Bangladesh",
+        "source": "Google News"
+      }
+    ],
+    "delivered_via": []
+  },
+  {
     "time": "2026-11-19T11:52:06.509752+00:00",
     "kind": "spike",
     "subject": "⚠️ UNDSS monitor: negative coverage spike (3 in 24h)",
