@@ -1,5 +1,20 @@
 [
   {
+    "time": "2026-12-10T09:45:28.455239+00:00",
+    "window_start": "2026-12-08T09:45:28.455239+00:00",
+    "sources": {
+      "gdelt": "ok (0)",
+      "google_news": "ok (0)",
+      "reddit": "error: all 7 requests failed (HTTPError)",
+      "bluesky": "error: needs login — add BSKY_HANDLE and BSKY_APP_PASSWORD secrets"
+    },
+    "collected": 0,
+    "new": 0,
+    "total": 62,
+    "sentiment_engine": "",
+    "alerts": []
+  },
+  {
     "time": "2026-12-09T21:12:12.480189+00:00",
     "window_start": "2026-12-07T21:12:12.480189+00:00",
     "sources": {
@@ -2976,21 +2991,6 @@
   {
     "time": "2026-10-23T13:00:06.849281+00:00",
     "window_start": "2026-10-21T13:00:06.849281+00:00",
-    "sources": {
-      "gdelt": "ok (1)",
-      "google_news": "ok (1)",
-      "reddit": "error: all 7 requests failed (HTTPError)",
-      "bluesky": "error: needs login — add BSKY_HANDLE and BSKY_APP_PASSWORD secrets"
-    },
-    "collected": 2,
-    "new": 0,
-    "total": 10,
-    "sentiment_engine": "gdelt-tone",
-    "alerts": []
-  },
-  {
-    "time": "2026-10-23T09:51:27.536537+00:00",
-    "window_start": "2026-10-21T09:51:27.536537+00:00",
     "sources": {
       "gdelt": "ok (1)",
       "google_news": "ok (1)",
